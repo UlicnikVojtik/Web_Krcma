@@ -1,0 +1,276 @@
+:root {
+    --pozadi-stranky: #efe6d5;
+    --pozadi-obsahu: #fcf9f2;
+    --text-hlavni: #24170e;
+    --text-tlumeny: #574131;
+    --akcent: #7a1c1c;
+    --akcent-hover: #521010;
+    --ramecek: #cbb99d;
+    --pozadi-boxu: #f3ead8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--pozadi-stranky);
+    color: var(--text-hlavni);
+}
+
+.kontejner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+a {
+    color: var(--akcent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: bold;
+}
+
+a:hover,
+a:focus {
+    color: var(--akcent-hover);
+    text-decoration-thickness: 2px;
+}
+
+header {
+    background-color: var(--pozadi-obsahu);
+    border-bottom: 2px solid var(--ramecek);
+    padding: 12px 0;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: var(--text-hlavni);
+}
+
+.logo a:hover {
+    color: var(--akcent);
+    text-decoration: underline;
+}
+
+.podtitul {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-tlumeny);
+    font-style: italic;
+}
+
+nav {
+    background-color: var(--pozadi-boxu);
+    border-bottom: 2px solid var(--ramecek);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 6px 12px;
+    text-decoration: underline;
+    color: var(--text-hlavni);
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: var(--pozadi-obsahu);
+    color: var(--akcent);
+}
+
+nav a.aktivni {
+    background-color: var(--akcent);
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid var(--akcent);
+}
+
+main {
+    background-color: var(--pozadi-obsahu);
+    border-left: 1px solid var(--ramecek);
+    border-right: 1px solid var(--ramecek);
+    padding: 20px;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.75rem;
+    color: var(--akcent);
+    border-bottom: 1px solid var(--ramecek);
+    padding-bottom: 6px;
+}
+
+h2 {
+    margin-top: 24px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.obrazek-vlevo {
+    float: left;
+    margin-right: 14px;
+    margin-bottom: 6px;
+}
+
+.cistic {
+    clear: both;
+}
+
+.prehled-boxy {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.karta {
+    flex: 1 1 240px;
+    background-color: var(--pozadi-boxu);
+    border: 1px solid var(--ramecek);
+    padding: 14px;
+    border-radius: 4px;
+}
+
+.karta h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    color: var(--akcent);
+}
+
+.karta p:last-child {
+    margin-bottom: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+
+th, td {
+    border: 1px solid var(--ramecek);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--pozadi-boxu);
+    color: var(--akcent);
+}
+
+.formular-skupina {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+textarea {
+    width: 100%;
+    max-width: 480px;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid var(--ramecek);
+    background-color: var(--pozadi-obsahu);
+    color: var(--text-hlavni);
+}
+
+button[type="submit"] {
+    background-color: var(--akcent);
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--akcent-hover);
+}
+
+footer {
+    background-color: var(--pozadi-boxu);
+    border-top: 2px solid var(--ramecek);
+    padding: 14px 0;
+    font-size: 0.9rem;
+    color: var(--text-tlumeny);
+    text-align: center;
+}
+
+
+
+
+
+
+
+@media print {
+    body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+    }
+
+    .ne-tisk,
+    nav,
+    form {
+        display: none !important;
+    }
+
+    header,
+    main,
+    footer,
+    .karta,
+    th {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border-color: #000000 !important;
+    }
+
+    main {
+        border: none;
+        padding: 0;
+    }
+
+    .logo a {
+        color: #000000 !important;
+        font-size: 18pt;
+    }
+
+    a {
+        color: #000000 !important;
+        text-decoration: underline;
+    }
+}

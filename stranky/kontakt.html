@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakty, adresa a rezervace">
+    <meta name="keywords" content="kontakt, rezervace, adresa, telefon, U pivního soudku.">
+    <meta name="author" content="Krčma U pivního soudku">
+    <title>Kontakt a rezervace | U pivního soudku</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="pivo.png">
+</head>
+<body>
+
+<header>
+    <div class="kontejner">
+        <p class="logo"><a href="hlavni.html">U pivního soudku</a></p>
+        <p class="podtitul">Středověká krčma a poctivá kuchyně</p>
+    </div>
+</header>
+
+<nav class="ne-tisk" aria-label="Hlavní navigace">
+    <div class="kontejner">
+        <ul>
+            <li><a href="hlavni.html">Úvod</a></li>
+            <li><a href="nabidka.html">Nabídka jídel a nápojů</a></li>
+            <li><a href="akce.html">Akce a hostiny</a></li>
+            <li><a href="oteviraci_doba.html">Otevírací doba</a></li>
+            <li><a href="kontakt.html" class="aktivni" aria-current="page">Kontakt a rezervace</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="kontejner">
+    <h1>Kontakt a rezervace stolu</h1>
+    <p>Máte dotaz k naší nabídce nebo si chcete zamluvit dubový stůl pro večerní posezení? Ozvěte se nám telefonicky nebo vyplňte rezervační formulář níže.</p>
+
+    <div class="prehled-boxy">
+        <section class="karta">
+            <h2>Kde nás najdete</h2>
+            <p><strong>Krčma U pivního soudku</strong><br>
+            Kamenná 14<br>
+            110 00 Staré Město</p>
+            <p>Vchod do sklepení je přímo z průjezdu pod dřevěným vývěsním štítem se soudkem.</p>
+        </section>
+
+        <section class="karta">
+            <h2>Spojení na šenkýře</h2>
+            <p><strong>Telefon:</strong> <a href="tel:+420222333444">+420 222 333 444</a><br>
+            <strong>E-mail:</strong> <a href="mailto:upivnihosoudku@seznam.cz">upivnihosoudku@seznam.cz</a></p>
+            <p>Telefonické rezervace přijímáme každý den od 11:00.</p>
+        </section>
+    </div>
+
+    <h2>Rezervace stolu</h2>
+    <form action="#" method="post">
+        <div class="formular-skupina">
+            <label for="jmeno">Vaše jméno a příjmení *</label>
+            <input type="text" id="jmeno" name="jmeno" required>
+        </div>
+
+        <div class="formular-skupina">
+            <label for="email">Kontaktní e-mail *</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="formular-skupina">
+            <label for="datum">Datum návštěvy *</label>
+            <input type="date" id="datum" name="datum" required>
+        </div>
+
+        <div class="formular-skupina">
+            <label for="pocet">Počet osob *</label>
+            <input type="number" id="pocet" name="pocet" min="1" max="35" value="2" required>
+        </div>
+
+        <div class="formular-skupina">
+            <label for="poznamka">Poznámka k rezervaci (např. čas příchodu nebo zájem o hostinu)</label>
+            <textarea id="poznamka" name="poznamka" rows="4" maxlength="300"></textarea>
+        </div>
+
+        <button type="submit">Odeslat rezervaci</button>
+    </form>
+</main>
+
+<footer>
+    <div class="kontejner">
+        <p>Krčma <strong>U pivního soudku</strong> &bull; Kamenná 14, Staré Město &bull; <a href="hlavni.html">Úvodní strana</a></p>
+    </div>
+</footer>
+
+</body>
+</html>
